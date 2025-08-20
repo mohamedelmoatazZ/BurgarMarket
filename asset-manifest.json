@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/BurgarMarket/static/css/main.4415e06f.css",
+    "main.css": "/BurgarMarket/static/css/main.e4188943.css",
     "main.js": "/BurgarMarket/static/js/main.0ce2a589.js",
     "static/js/453.f1d796c2.chunk.js": "/BurgarMarket/static/js/453.f1d796c2.chunk.js",
     "static/media/hero-2.png": "/BurgarMarket/static/media/hero-2.12b0d8ea4fb63911c1fe.png",
@@ -36,12 +36,12 @@
     "static/media/brand-15.png": "/BurgarMarket/static/media/brand-15.aca9a73f96179d3495e4.png",
     "static/media/brand-16.png": "/BurgarMarket/static/media/brand-16.39e872b117651240bc57.png",
     "index.html": "/BurgarMarket/index.html",
-    "main.4415e06f.css.map": "/BurgarMarket/static/css/main.4415e06f.css.map",
+    "main.e4188943.css.map": "/BurgarMarket/static/css/main.e4188943.css.map",
     "main.0ce2a589.js.map": "/BurgarMarket/static/js/main.0ce2a589.js.map",
     "453.f1d796c2.chunk.js.map": "/BurgarMarket/static/js/453.f1d796c2.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.4415e06f.css",
+    "static/css/main.e4188943.css",
     "static/js/main.0ce2a589.js"
   ]
 }
